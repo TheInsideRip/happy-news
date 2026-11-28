@@ -17,7 +17,24 @@
           "age_text": "27 hours ago"
         }
       ]
+    },
+    "afternoon": {
+      "published_at": "2026-11-28T18:00:02.861925-05:00",
+      "time_text": "6:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Their loss changed Appalachian forests for ever. Now the American chestnut is back",
+          "url": "https://www.theguardian.com/environment/2026/nov/24/american-chestnut-tree-restored-science-persistence-aoe",
+          "source": "Guardian Science",
+          "label": "earth",
+          "summary": "The American chestnut was once a giant of Appalachian forests. A parasitic blight nearly wiped it out, and for almost a century it has been considered functionally extinct in the US. Now scientists are using new techniques to grow chestnut plants that can resist that blight. Farmers and conservationists like Jeff White in Maryland are watching the trees return with something close to awe.",
+          "why_good": "A tree lost for nearly a century is being brought back to American forests by plants that resist the disease that killed it.",
+          "evergreen": false,
+          "age_text": "Tuesday"
+        }
+      ]
     }
   },
-  "updated_text": "1:00 pm"
+  "updated_text": "6:00 pm"
 }
