@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-28",
+  "slots": {
+    "morning": {
+      "published_at": "2026-11-28T13:00:01.695465-05:00",
+      "time_text": "1:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Aerial Photos Show Florida Bay Recovering as Everglades Restoration Sends Water Its Way",
+          "url": "https://news.mongabay.com/custom-story/2026/11/aerial-photos-show-recovery-of-florida-bay-us-as-restoration-sends-everglades-water/",
+          "source": "Mongabay",
+          "label": "earth",
+          "summary": "For decades, draining the Everglades cut off much of the fresh water that once flowed into Florida Bay. Under the Comprehensive Everglades Restoration Plan, those flows are now slowly increasing. Helicopter surveys by ecologist Mark Ian Cook show the difference from above, with wading birds, wintering waterfowl and American flamingos returning to the bay. It is a hopeful sign that undoing old damage can bring wildlife back.",
+          "why_good": "A long-running restoration effort is measurably working, and the birds coming back are the proof.",
+          "evergreen": false,
+          "age_text": "27 hours ago"
+        }
+      ]
+    }
+  },
+  "updated_text": "1:00 pm"
+}
