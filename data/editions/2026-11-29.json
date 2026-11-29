@@ -17,7 +17,24 @@
           "age_text": "50 hours ago"
         }
       ]
+    },
+    "afternoon": {
+      "published_at": "2026-11-29T18:00:02.949419-05:00",
+      "time_text": "6:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "First hippo born at safari park in more than 40 years",
+          "url": "https://www.bbc.co.uk/news/videos/cm0qjlv9lelzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Science",
+          "label": "animals",
+          "summary": "A baby hippo has been born at Longleat Safari Park in England. It is the first hippo calf born there in more than 40 years. The birth is part of a European breeding programme, where zoos and parks work together to help hippos thrive. It's a lovely bit of new life to brighten your day.",
+          "why_good": "A long-awaited birth through a cooperative breeding programme, and a heartwarming animal story with no downside.",
+          "evergreen": false,
+          "age_text": "39 hours ago"
+        }
+      ]
     }
   },
-  "updated_text": "1:00 pm"
+  "updated_text": "6:00 pm"
 }
