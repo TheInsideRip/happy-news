@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-30",
+  "slots": {
+    "morning": {
+      "published_at": "2026-11-30T13:00:01.779778-05:00",
+      "time_text": "1:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Tigers reclaim lost territory in Thailand as conservation efforts start to pay off",
+          "url": "https://news.mongabay.com/2026/11/tigers-reclaim-lost-territory-in-thailand-as-conservation-efforts-start-to-pay-off/",
+          "source": "Mongabay",
+          "label": "animals",
+          "summary": "Tigers are raising young again in Salak Phra Wildlife Sanctuary in western Thailand. Ten years ago, conservationists began helping the deer and other wild animals that tigers hunt to recover. Camera traps set up in 2025 then photographed five Indochinese tigers, including two cubs. Seeing young ones there is a strong sign the tigers feel at home again.",
+          "why_good": "A rare, endangered big cat is breeding again in a place it had lost, because people patiently rebuilt its food supply.",
+          "evergreen": false,
+          "age_text": "15 hours ago"
+        }
+      ]
+    }
+  },
+  "updated_text": "1:00 pm"
+}
