@@ -17,7 +17,24 @@
           "age_text": "15 hours ago"
         }
       ]
+    },
+    "afternoon": {
+      "published_at": "2026-11-30T18:00:02.659543-05:00",
+      "time_text": "6:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "'On the ocean, you can't doubt yourself': first Hawaiian women traditional navigators on sailing, storms and kuleana",
+          "url": "https://www.theguardian.com/environment/2026/nov/30/pacific-hawaii-polynesia-micronesia-female-traditional-navigators-women-pwo",
+          "source": "Guardian Environment",
+          "label": "people",
+          "summary": "Four women have become the first in Hawaii to be granted pwo, the sacred title given to master traditional navigators. These are people who can steer a voyaging canoe across open ocean using the stars, waves and wind instead of modern instruments. One of them, Shantell De Silva, recently took her first turn as lead navigator on the canoe Hōkūle'a, sailing away from Tahiti through squalls in the dark. The honor carries deep responsibility, because it is about looking after people, culture and community as much as steering a canoe.",
+          "why_good": "A centuries-old Pacific tradition has reached a milestone, with women stepping into one of its most respected roles.",
+          "evergreen": false,
+          "age_text": "10 hours ago"
+        }
+      ]
     }
   },
-  "updated_text": "1:00 pm"
+  "updated_text": "6:00 pm"
 }
