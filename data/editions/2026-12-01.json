@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-01",
+  "slots": {
+    "morning": {
+      "published_at": "2026-12-01T13:00:02.058214-05:00",
+      "time_text": "1:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Heat Insurance Pays Workers to Stay Home When Temperatures Spike",
+          "url": "https://reasonstobecheerful.world/heat-insurance-india-workers/",
+          "source": "Reasons to be Cheerful",
+          "label": "people",
+          "summary": "In Gujarat, India, outdoor workers like farm laborer Suryaba Jadeja once had to choose between working in dangerous heat and losing a day's pay. Now a heat insurance programme pays workers when temperatures spike, so they can stay safely at home instead. It gives people who earn their living outdoors a financial cushion on the hottest days. As summers get hotter, it's a practical way to protect both their health and their income.",
+          "why_good": "A working programme is already giving outdoor workers in India income protection so they don't have to risk their health in extreme heat.",
+          "evergreen": false,
+          "age_text": "9 hours ago"
+        }
+      ]
+    }
+  },
+  "updated_text": "1:00 pm"
+}
