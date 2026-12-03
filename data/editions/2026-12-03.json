@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-03",
+  "slots": {
+    "morning": {
+      "published_at": "2026-12-03T13:00:02.848105-05:00",
+      "time_text": "1:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "How Seahorses Came Home to the Gulf of Naples",
+          "url": "https://reasonstobecheerful.world/how-seahorses-came-home-to-the-gulf-of-naples/",
+          "source": "Reasons to be Cheerful",
+          "label": "ocean",
+          "summary": "Last July, researchers on a routine monitoring dive in the Gaiola Underwater Park, a protected marine area in the Gulf of Naples, Italy, spotted something they weren't expecting. They were busy counting shoots and leaf bundles in the seagrass meadow when seahorses turned up in the habitat they were surveying. The seahorses have returned to these protected waters, a sign that the seagrass meadow is healthy enough to shelter them again. It's a small, charming sign that looking after a patch of sea can bring its wildlife back.",
+          "why_good": "Seahorses returning to a protected marine area shows that conservation is working and a damaged coastal habitat is recovering.",
+          "evergreen": false,
+          "age_text": "9 hours ago"
+        }
+      ]
+    }
+  },
+  "updated_text": "1:00 pm"
+}
