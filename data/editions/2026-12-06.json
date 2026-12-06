@@ -17,7 +17,24 @@
           "age_text": "54 hours ago"
         }
       ]
+    },
+    "afternoon": {
+      "published_at": "2026-12-06T18:00:02.139699-05:00",
+      "time_text": "6:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Germany returns 'lost' Stone Age artefacts stolen from Greece by Nazi official",
+          "url": "https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece",
+          "source": "Guardian Science",
+          "label": "world",
+          "summary": "The German state of Saxony-Anhalt has handed back more than 8,000 Stone Age objects to Greece. They were dug out of a cave near Thebes in 1941 by a Nazi archaeologist during the wartime occupation. The collection had been thought missing for decades. Now it is going home, where Greek experts can study it and people can learn from it.",
+          "why_good": "A wrong from more than 80 years ago has been put right, and thousands of pieces of ancient history are back where they belong.",
+          "evergreen": false,
+          "age_text": "32 hours ago"
+        }
+      ]
     }
   },
-  "updated_text": "1:00 pm"
+  "updated_text": "6:00 pm"
 }
