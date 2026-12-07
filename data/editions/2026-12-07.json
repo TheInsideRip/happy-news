@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-07",
+  "slots": {
+    "morning": {
+      "published_at": "2026-12-07T13:00:02.207069-05:00",
+      "time_text": "1:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Uzbekistan Is Writing a New Chapter for Young Readers",
+          "url": "https://reasonstobecheerful.world/translating-books-into-uzbek/",
+          "source": "Reasons to be Cheerful",
+          "label": "people",
+          "summary": "As a high school student in Uzbekistan, Komiljon Ibrokhimov wanted to read great books like those of Adam Smith and Karl Marx, but he couldn't find them in his own language, Uzbek. Now 20 and studying to become an economist, he is part of an effort to bring important books to young Uzbek readers in their mother tongue. The story is about translation opening doors, so that curious students no longer need a second language to get to big ideas. Only the opening of the article was available to me, so the details of the translation work are best confirmed in the full piece.",
+          "why_good": "Young people in Uzbekistan are gaining access to important books in their own language, which makes learning and ideas open to more of them.",
+          "evergreen": false,
+          "age_text": "9 hours ago"
+        }
+      ]
+    }
+  },
+  "updated_text": "1:00 pm"
+}
