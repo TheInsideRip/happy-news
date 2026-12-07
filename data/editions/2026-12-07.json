@@ -17,7 +17,24 @@
           "age_text": "9 hours ago"
         }
       ]
+    },
+    "afternoon": {
+      "published_at": "2026-12-07T18:00:02.143863-05:00",
+      "time_text": "6:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Otters make 'remarkable' return to rivers after 50 years",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Science",
+          "label": "animals",
+          "summary": "Otters are back in Welsh rivers about 50 years after they nearly disappeared from them. An environmental body describes the recovery as remarkable. It says the comeback is down to legal protections for otters, cleaner rivers with less pollution, and wider conservation work. These shy, playful animals are now living again in waters where they were once lost.",
+          "why_good": "A species that was nearly lost has recovered because people protected it and cleaned up its rivers. It shows that conservation can work.",
+          "evergreen": false,
+          "age_text": "16 hours ago"
+        }
+      ]
     }
   },
-  "updated_text": "1:00 pm"
+  "updated_text": "6:00 pm"
 }
