@@ -17,7 +17,24 @@
           "age_text": "21 hours ago"
         }
       ]
+    },
+    "afternoon": {
+      "published_at": "2026-12-08T18:00:02.284262-05:00",
+      "time_text": "6:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Return of otters to Kuala Lumpur's Klang River suggests urban cleanup progress",
+          "url": "https://news.mongabay.com/short-article/2026/12/return-of-otters-to-kuala-lumpurs-klang-river-suggests-urban-cleanup-progress/",
+          "source": "Mongabay",
+          "label": "animals",
+          "summary": "Smooth-coated otters, a species at risk of dying out, are being spotted more and more along the Klang River in Malaysia's capital, Kuala Lumpur. The river was once rated Class 5, the worst pollution grade in the country's national river rankings. Otters need clean water and plenty of fish to thrive, so seeing them settle back into the middle of a big city is a hopeful sign. It suggests that years of cleanup work are paying off for both wildlife and the people who live beside the river.",
+          "why_good": "A once badly polluted city river is clean enough for a vulnerable species to return, which shows cleanup efforts really worked.",
+          "evergreen": false,
+          "age_text": "7 hours ago"
+        }
+      ]
     }
   },
-  "updated_text": "1:00 pm"
+  "updated_text": "6:00 pm"
 }
