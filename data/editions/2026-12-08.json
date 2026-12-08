@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-08",
+  "slots": {
+    "morning": {
+      "published_at": "2026-12-08T13:00:02.230423-05:00",
+      "time_text": "1:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+          "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+          "source": "NASA",
+          "label": "space",
+          "summary": "NASA's new Nancy Grace Roman Space Telescope has sent back its first pictures, and they are stunning. Seven new views were unveiled on Monday, including a billion-pixel image of the Carina Nebula, a wide look at the Orion Nebula's star birth, the crowded heart of our Milky Way, and a cluster of galaxies more than 800 million light-years away. The telescope can photograph huge patches of sky in sharp detail, far faster than older telescopes. The images also prove out new technology that will one day be used to photograph planets outside our solar system.",
+          "why_good": "A major new space telescope is working beautifully, and it has begun a mission to help us understand the universe and find new worlds.",
+          "evergreen": false,
+          "age_text": "21 hours ago"
+        }
+      ]
+    }
+  },
+  "updated_text": "1:00 pm"
+}
