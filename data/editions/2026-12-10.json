@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-10",
+  "slots": {
+    "morning": {
+      "published_at": "2026-12-10T13:00:02.550728-05:00",
+      "time_text": "1:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Montana's Speedy New Path to In-Demand Jobs",
+          "url": "https://reasonstobecheerful.world/montana-college-microcredentials/",
+          "source": "Reasons to be Cheerful",
+          "label": "people",
+          "summary": "Shayna McCann was 35, newly divorced, and working a low-paying health care job when she felt stuck. Then she heard about a seven-week welding program offered through a Montana college. Montana's colleges are now offering short, focused credentials like this one, so people can train quickly for jobs that employers need to fill. For people like Shayna, it's a faster and more affordable route to a better paycheck than a traditional degree.",
+          "why_good": "A working education programme is giving adults a quick, practical way into in-demand jobs and a steadier livelihood.",
+          "evergreen": false,
+          "age_text": "2 hours ago"
+        }
+      ]
+    }
+  },
+  "updated_text": "1:00 pm"
+}
