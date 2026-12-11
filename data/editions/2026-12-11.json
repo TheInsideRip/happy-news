@@ -17,7 +17,24 @@
           "age_text": "9 hours ago"
         }
       ]
+    },
+    "afternoon": {
+      "published_at": "2026-12-11T18:00:02.979406-05:00",
+      "time_text": "6:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Feared nearly extinct, rare patas monkeys spotted again in western Serengeti",
+          "url": "https://news.mongabay.com/short-article/2026/12/feared-nearly-extinct-rare-patas-monkeys-spotted-again-in-western-serengeti/",
+          "source": "Mongabay",
+          "label": "animals",
+          "summary": "Scientists in Tanzania have confirmed that southern patas monkeys are still alive in the western Serengeti. Many people feared this critically endangered species was close to disappearing from the area. The western Serengeti is its last stronghold, and no one had spotted a single monkey there for a very long time. Now that they have been seen again, conservationists have real evidence that the species is hanging on and a reason to keep protecting its home.",
+          "why_good": "A species feared close to vanishing from its last stronghold has been confirmed alive, giving conservationists a real chance to protect it.",
+          "evergreen": false,
+          "age_text": "18 hours ago"
+        }
+      ]
     }
   },
-  "updated_text": "1:00 pm"
+  "updated_text": "6:00 pm"
 }
