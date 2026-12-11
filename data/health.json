@@ -1,5 +1,5 @@
 {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "last_success": "2026-12-10T18:00:13.949398+00:00",
   "failures": [
     {
@@ -40,6 +40,10 @@
     },
     {
       "at": "2026-12-09T23:00:10.434227+00:00",
+      "reason": "model output unusable after one retry: model returned no stories"
+    },
+    {
+      "at": "2026-12-10T23:00:11.892810+00:00",
       "reason": "model output unusable after one retry: model returned no stories"
     }
   ],

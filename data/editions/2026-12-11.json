@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-11",
+  "slots": {
+    "morning": {
+      "published_at": "2026-12-11T13:00:01.857963-05:00",
+      "time_text": "1:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "How Himalayan Homes Stay Toasty Without Heaters",
+          "url": "https://reasonstobecheerful.world/passive-solar-heating-ladakh/",
+          "source": "Reasons to be Cheerful",
+          "label": "earth",
+          "summary": "In Ladakh, high in the Himalayas, winter temperatures can drop well below freezing. Keeping a home warm usually means hours of gathering firewood and tending smoky indoor fires. Homes built with passive solar design instead capture the sun's warmth and hold it inside, so families can stay cozy through the long winter without relying on heaters. That saves time and money, and it means less smoke in the air people breathe at home.",
+          "why_good": "Homes that use the sun's free warmth instead of firewood save families money and effort, give them cleaner indoor air, and cut the need to burn fuel in a fragile mountain region.",
+          "evergreen": false,
+          "age_text": "9 hours ago"
+        }
+      ]
+    }
+  },
+  "updated_text": "1:00 pm"
+}
