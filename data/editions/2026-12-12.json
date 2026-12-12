@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-12",
+  "slots": {
+    "morning": {
+      "published_at": "2026-12-12T13:00:02.085015-05:00",
+      "time_text": "1:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Former egg collectors lead night patrols to save Malaysia's endangered river turtles",
+          "url": "https://news.mongabay.com/short-article/2026/12/former-egg-collectors-lead-night-patrols-to-save-malaysias-endangered-river-turtles/",
+          "source": "Mongabay",
+          "label": "animals",
+          "summary": "Along the Kemaman River on Malaysia's east coast, a team of 13 men now spend their nights guarding rare river turtles. These same men used to collect turtle eggs to eat. Their local knowledge of the riverbanks makes them well suited to the work. They have gone from taking the eggs to protecting the turtles that lay them.",
+          "why_good": "People who once threatened an endangered species have become its guardians, which gives the turtles a better chance to survive.",
+          "evergreen": false,
+          "age_text": "29 hours ago"
+        }
+      ]
+    }
+  },
+  "updated_text": "1:00 pm"
+}
