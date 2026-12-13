@@ -17,7 +17,24 @@
           "age_text": "1 hour ago"
         }
       ]
+    },
+    "afternoon": {
+      "published_at": "2026-12-13T18:00:02.830036-05:00",
+      "time_text": "6:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Escaped tiger recaptured alive in India after a week on loose",
+          "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Science",
+          "label": "animals",
+          "summary": "A 12-year-old tiger that slipped out of a rescue centre in Chennai, India, has been safely caught again after a week on the loose. Teams used elephants, thermal-imaging drones, trained commandos and even live goats as bait to track it down. Nobody was reported hurt, and the tiger came through the ordeal alive. It is a happy ending for the big cat and for the people living nearby.",
+          "why_good": "A week-long search ended with the tiger recaptured alive and no harm reported, a careful rescue that kept both people and wildlife safe.",
+          "evergreen": false,
+          "age_text": "20 hours ago"
+        }
+      ]
     }
   },
-  "updated_text": "1:00 pm"
+  "updated_text": "6:00 pm"
 }
