@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-13",
+  "slots": {
+    "morning": {
+      "published_at": "2026-12-13T13:00:02.081096-05:00",
+      "time_text": "1:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+          "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+          "source": "NASA",
+          "label": "space",
+          "summary": "Kazakhstan has become the 79th country to sign the Artemis Accords, a shared set of principles for exploring space safely and openly. The accords bring nations together to work alongside the United States on peaceful, transparent space exploration. Kazakhstan's signature also helps make this a record year, with more countries joining in 2026 than in any year before. Each new signer adds to a growing circle of countries agreeing to play by the same friendly rules beyond Earth.",
+          "why_good": "A real agreement was signed, and a record number of countries have now committed to cooperating peacefully in space.",
+          "evergreen": false,
+          "age_text": "1 hour ago"
+        }
+      ]
+    }
+  },
+  "updated_text": "1:00 pm"
+}
