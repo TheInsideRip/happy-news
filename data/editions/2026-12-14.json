@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-14",
+  "slots": {
+    "morning": {
+      "published_at": "2026-12-14T13:00:01.824857-05:00",
+      "time_text": "1:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Why Teachers Are Bringing Food Into Classrooms",
+          "url": "https://reasonstobecheerful.world/why-teachers-are-bringing-food-into-classrooms/",
+          "source": "Reasons to be Cheerful",
+          "label": "people",
+          "summary": "Teachers are bringing food into their classrooms to give students new experiences. Samuel Hill, a Chicago high school junior, tried Quorn, a meat substitute made from fungus, for the first time last year. He says he isn't usually a mushroom fan, but it was cooked into a vegetarian version of turkey tetrazzini and it impressed him. The excerpt was cut off, so the full article is the place to find out how widely the approach is spreading.",
+          "why_good": "Teens are getting hands-on chances to try new foods in class, and at least one found a dish he liked. The excerpt was truncated, so how far the programme reaches is unconfirmed, and only one candidate was supplied.",
+          "evergreen": false,
+          "age_text": "9 hours ago"
+        }
+      ]
+    }
+  },
+  "updated_text": "1:00 pm"
+}
