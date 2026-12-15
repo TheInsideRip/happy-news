@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-15",
+  "slots": {
+    "morning": {
+      "published_at": "2026-12-15T13:00:01.877382-05:00",
+      "time_text": "1:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Today's Cooking Oil Could Become Tomorrow's Soap",
+          "url": "https://reasonstobecheerful.world/turning-garbage-into-soap/",
+          "source": "Reasons to be Cheerful",
+          "label": "earth",
+          "summary": "When Nivatha Balendra was 17, she watched a train carrying crude oil derail in Lac-Mégantic, Quebec, not far from her home in Montreal. The disaster spilled millions of liters of oil into the town and its waterways, and she was moved to act even while still in high school. Her work now centers on giving used cooking oil, something most of us pour away as garbage, a second life as soap. It's a small, practical way to keep waste out of the environment and turn it into something useful.",
+          "why_good": "A young person turned a hard moment into a practical idea that gives kitchen waste a useful second life as soap.",
+          "evergreen": false,
+          "age_text": "9 hours ago"
+        }
+      ]
+    }
+  },
+  "updated_text": "1:00 pm"
+}
