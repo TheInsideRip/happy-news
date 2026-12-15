@@ -17,7 +17,24 @@
           "age_text": "9 hours ago"
         }
       ]
+    },
+    "afternoon": {
+      "published_at": "2026-12-15T18:00:02.862042-05:00",
+      "time_text": "6:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "New jaguar refuge in Brazil's Pantanal closes major gap in habitat corridor",
+          "url": "https://news.mongabay.com/short-article/2026/12/new-jaguar-refuge-in-brazils-pantanal-closes-major-gap-in-habitat-corridor/",
+          "source": "Mongabay",
+          "label": "animals",
+          "summary": "Brazil's Mato Grosso state has created two new refuges for jaguars in the Pantanal, the vast wetlands in the heart of South America. The new protected areas were officially decreed on December 10. They fill the very last gap in a protected corridor of about 3.5 million hectares (8.6 million acres) that stretches across the border into Bolivia. That means jaguars now have an unbroken stretch of safe habitat to roam, hunt and raise their young.",
+          "why_good": "A real, signed protection decision that completes a huge connected habitat for one of South America's most iconic big cats.",
+          "evergreen": false,
+          "age_text": "4 hours ago"
+        }
+      ]
     }
   },
-  "updated_text": "1:00 pm"
+  "updated_text": "6:00 pm"
 }
