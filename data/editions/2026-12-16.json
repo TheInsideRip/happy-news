@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-16",
+  "slots": {
+    "morning": {
+      "published_at": "2026-12-16T13:00:01.846119-05:00",
+      "time_text": "1:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Food Allergy Rates Have Fallen by One-Third 10 Years After New Infant Guidelines",
+          "url": "https://www.goodnewsnetwork.org/food-allergy-rates-have-fallen-by-one-third-10-years-after-new-infant-guidelines/",
+          "source": "Good News Network",
+          "label": "health",
+          "summary": "Ten years ago, Australian health guidelines began advising parents to introduce common allergy-causing foods, like peanut and egg, to babies during their first year of life. Now the results are in: childhood food allergy rates in Australia have dropped by almost one-third. For years, families were told to hold these foods back, so this change in advice turned out to be a real turnaround. Fewer children growing up with food allergies means less worry at mealtimes, birthday parties, and school for many families.",
+          "why_good": "A simple change in feeding advice has measurably cut childhood food allergies by about a third, an actual result seen over a decade.",
+          "evergreen": false,
+          "age_text": "3 hours ago"
+        }
+      ]
+    }
+  },
+  "updated_text": "1:00 pm"
+}
