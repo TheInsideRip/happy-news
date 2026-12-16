@@ -17,7 +17,24 @@
           "age_text": "3 hours ago"
         }
       ]
+    },
+    "afternoon": {
+      "published_at": "2026-12-16T18:00:02.834282-05:00",
+      "time_text": "6:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Food Banks Nationwide See Millions of Dollars After Mackenzie Scott's Record $1 Billion Donation",
+          "url": "https://www.goodnewsnetwork.org/mackenzie-scott-feeding-america-food-banks/",
+          "source": "Good News Network",
+          "label": "people",
+          "summary": "MacKenzie Scott has given a record $1 billion to Feeding America, the country's largest network of hunger-relief groups. Food banks across the U.S. are now learning how much of that gift is coming their way, and many are already making plans. They expect to buy more food, make more deliveries and serve more meals to neighbors who need them. For a lot of local food banks, it means millions of dollars to help families put dinner on the table.",
+          "why_good": "A record gift has actually been made and is now reaching local food banks, so more families will get fed.",
+          "evergreen": false,
+          "age_text": "6 hours ago"
+        }
+      ]
     }
   },
-  "updated_text": "1:00 pm"
+  "updated_text": "6:00 pm"
 }
