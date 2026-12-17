@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-17",
+  "slots": {
+    "morning": {
+      "published_at": "2026-12-17T13:00:02.394687-05:00",
+      "time_text": "1:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "'Sistine Chapel of the Andes' and its Sumptuous Murals Reopen Following Years of Restoration",
+          "url": "https://www.goodnewsnetwork.org/sistine-chapel-of-the-andes-and-its-sumptuous-murals-reopen-following-years-of-restoration/",
+          "source": "Good News Network",
+          "label": "world",
+          "summary": "A 17th century church in Bolivia, the Church of Curahuara de Carangas, has reopened after years of careful restoration. It is often called the \"Sistine Chapel of the Andes\" because its walls are covered in spectacular murals. The paintings show scenes from the Bible, blended with indigenous Andean imagery. It is one of the country's most treasured historic sites, and visitors can once again see its colorful artwork.",
+          "why_good": "A beloved piece of cultural heritage has been carefully restored and reopened for people to enjoy.",
+          "evergreen": false,
+          "age_text": "5 hours ago"
+        }
+      ]
+    }
+  },
+  "updated_text": "1:00 pm"
+}
