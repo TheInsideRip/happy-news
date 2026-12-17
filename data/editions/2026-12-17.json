@@ -17,7 +17,24 @@
           "age_text": "5 hours ago"
         }
       ]
+    },
+    "afternoon": {
+      "published_at": "2026-12-17T18:00:02.567708-05:00",
+      "time_text": "6:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Meet the 105-Year-Old Prom Queen. See How Her Community Came Together to Celebrate her Big Day",
+          "url": "https://www.goodnewsnetwork.org/105-year-old-winter-wonderland-prom-germantown/",
+          "source": "Good News Network",
+          "label": "people",
+          "summary": "Staff at a Pennsylvania nursing home realized that nobody had celebrated Lucy Taylor's 103rd birthday, and they were determined to make it up to her. For her 105th, which fell on Dec. 13, they threw her a winter wonderland prom. There was a tiara, a live DJ, and friends dressed to the nines. The whole community pitched in to give her a night to remember.",
+          "why_good": "A heartwarming celebration that actually happened, showing a community making an older neighbor feel seen and special.",
+          "evergreen": false,
+          "age_text": "7 hours ago"
+        }
+      ]
     }
   },
-  "updated_text": "1:00 pm"
+  "updated_text": "6:00 pm"
 }
