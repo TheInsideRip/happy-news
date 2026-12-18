@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-18",
+  "slots": {
+    "morning": {
+      "published_at": "2026-12-18T13:00:02.289441-05:00",
+      "time_text": "1:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Critically-Endangered Crocodile Reintroduction Celebrated as 'Miracle on the Orinoco'",
+          "url": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/",
+          "source": "Good News Network",
+          "label": "animals",
+          "summary": "One of the most endangered reptiles in the world just got a big new chance at life in the wild. Colombian authorities released 19 adult Orinoco crocodiles back into the mighty Orinoco River. People are calling it the 'Miracle on the Orinoco.' It was the first-ever reintroduction of its kind, and it gives the species a real opportunity to build up its numbers again in its natural home.",
+          "why_good": "A critically endangered species has been returned to the wild, giving it a real chance to recover.",
+          "evergreen": false,
+          "age_text": "3 hours ago"
+        }
+      ]
+    }
+  },
+  "updated_text": "1:00 pm"
+}
