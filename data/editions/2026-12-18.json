@@ -17,7 +17,24 @@
           "age_text": "3 hours ago"
         }
       ]
+    },
+    "afternoon": {
+      "published_at": "2026-12-18T18:00:02.399117-05:00",
+      "time_text": "6:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Congress Clears Way for Pet Shelters to Receive Donations That Would Otherwise Be Thrown Out",
+          "url": "https://www.goodnewsnetwork.org/congress-clears-way-for-pet-shelters-to-receive-donations-that-would-otherwise-be-thrown-out/",
+          "source": "Good News Network",
+          "label": "government",
+          "summary": "Congress has passed a bill that makes it much easier to give pet food and other supplies to animal shelters. Until now, many businesses worried they could be held legally responsible if they donated expired or second-hand products, so a lot of perfectly useful items ended up in the trash. The new federal law guarantees liability protections for anyone making a good-faith donation. It is expected to especially encourage large businesses to share what they have. Shelters are celebrating, because more food and supplies can now reach the animals who need them.",
+          "why_good": "A new law has passed that removes a legal barrier, so useful supplies go to shelter animals instead of the landfill.",
+          "evergreen": false,
+          "age_text": "32 hours ago"
+        }
+      ]
     }
   },
-  "updated_text": "1:00 pm"
+  "updated_text": "6:00 pm"
 }
