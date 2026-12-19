@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-19",
+  "slots": {
+    "morning": {
+      "published_at": "2026-12-19T13:00:02.241285-05:00",
+      "time_text": "1:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Christmas Lights Were This Pest Control Boss' Chance to Keep His Team Employed in Winter",
+          "url": "https://www.goodnewsnetwork.org/christmas-lights-were-this-pest-control-boss-chance-to-keep-his-team-employed-in-winter/",
+          "source": "Good News Network",
+          "label": "people",
+          "summary": "A New Jersey man who runs a mosquito and pest control business has swapped bug lights for Christmas lights this winter. For about seven years his company shut down from November to March, and every year he worried about his crew going without paychecks. Now he has put his team to work in the off-season, so they keep earning through the holidays. It's a small, practical act of loyalty that keeps real people employed when work would normally dry up.",
+          "why_good": "A boss found a creative way to keep his workers paid through the slow winter months, and it has already happened.",
+          "evergreen": false,
+          "age_text": "29 hours ago"
+        }
+      ]
+    }
+  },
+  "updated_text": "1:00 pm"
+}
