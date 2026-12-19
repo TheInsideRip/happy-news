@@ -17,7 +17,24 @@
           "age_text": "29 hours ago"
         }
       ]
+    },
+    "afternoon": {
+      "published_at": "2026-12-19T18:00:01.944835-05:00",
+      "time_text": "6:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "She Received 500,000 Christmas Cards as a Dying Wish – Then Lived to Tell the Story 66 Years Later",
+          "url": "https://www.goodnewsnetwork.org/dorothy-ridgeway-500000-christmas-cards-1960/",
+          "source": "Good News Network",
+          "label": "people",
+          "summary": "In 1960, nine-year-old Dorothy Ridgeway was thought to be dying, and she said she wanted Christmas cards. More than half a million arrived from all over the world. Sixty-six years later, a Virginia TV anchor wondered what had become of her and asked his viewers if anyone knew. Dorothy is still here to tell the story, and the kindness of all those strangers is remembered along with her.",
+          "why_good": "A child's simple wish brought out the generosity of strangers worldwide, and she lived to see the story told again decades later.",
+          "evergreen": false,
+          "age_text": "35 hours ago"
+        }
+      ]
     }
   },
-  "updated_text": "1:00 pm"
+  "updated_text": "6:00 pm"
 }
