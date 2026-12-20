@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-20",
+  "slots": {
+    "morning": {
+      "published_at": "2026-12-20T13:00:02.506613-05:00",
+      "time_text": "1:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Eating Walnuts Can Lower Cholesterol, Alzheimer's Risk, Heart Stress – And Now Diabetes",
+          "url": "https://www.goodnewsnetwork.org/eating-walnuts-can-lower-cholesterol-and-now-diabetes/",
+          "source": "Good News Network",
+          "label": "health",
+          "summary": "Walnuts have already been linked to lower cholesterol and a healthier heart. Now researchers at Harvard have found that people who regularly eat this festive favorite also have a lower risk of developing diabetes. It's a simple, everyday food, and the finding adds one more reason to enjoy a handful with your holiday snacks. This is a study of eating habits and health, so it shows a link rather than proof that walnuts alone cause the benefit.",
+          "why_good": "A real research result showing a familiar, affordable food is tied to lower diabetes risk, though it is an association rather than a proven cure.",
+          "evergreen": false,
+          "age_text": "just now"
+        }
+      ]
+    }
+  },
+  "updated_text": "1:00 pm"
+}
