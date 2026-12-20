@@ -17,7 +17,24 @@
           "age_text": "just now"
         }
       ]
+    },
+    "afternoon": {
+      "published_at": "2026-12-20T18:00:02.269967-05:00",
+      "time_text": "6:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Seasons Greetings, Earthlings! NASA Unveils Reindeer, Angel, and Christmas Tree Made of Stars",
+          "url": "https://www.goodnewsnetwork.org/nasa-unveils-reindeer-angel-and-christmas-tree-made-of-stars/",
+          "source": "Good News Network",
+          "label": "space",
+          "summary": "NASA has shared a set of holiday-themed images from its Chandra X-ray Observatory and other telescopes. They show four star-forming regions of the universe that look like familiar Christmas sights, including a reindeer, an angel and a Christmas tree. These are real clouds of gas and newborn stars, captured from far out in space. It's a cheerful reminder that the universe can be beautiful, and a nice way to look up this season.",
+          "why_good": "It's a real, delightful release of space images that brings wonder and holiday cheer, with no strings attached.",
+          "evergreen": false,
+          "age_text": "3 hours ago"
+        }
+      ]
     }
   },
-  "updated_text": "1:00 pm"
+  "updated_text": "6:00 pm"
 }
