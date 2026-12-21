@@ -17,7 +17,24 @@
           "age_text": "9 hours ago"
         }
       ]
+    },
+    "afternoon": {
+      "published_at": "2026-12-21T18:00:02.310376-05:00",
+      "time_text": "6:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Solar Panels Power Ohio Water Treatment Plant While Floating on its Reservoir",
+          "url": "https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/",
+          "source": "Good News Network",
+          "label": "earth",
+          "summary": "An Ohio city has put a floating solar array on the reservoir that feeds its water treatment plant, and it is already cutting the utility's power use. The 2 megawatt array makes as much electricity as a regular solar farm, but it needs only half the land. That saved the city about 3.5 acres that can be used for other things. It's a clever two-for-one: cleaner power for the water system and more open space for the community.",
+          "why_good": "It's a finished project that is already running, cutting energy use for a public water system while saving land.",
+          "evergreen": false,
+          "age_text": "3 hours ago"
+        }
+      ]
     }
   },
-  "updated_text": "1:00 pm"
+  "updated_text": "6:00 pm"
 }
