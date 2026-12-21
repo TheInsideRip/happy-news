@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-21",
+  "slots": {
+    "morning": {
+      "published_at": "2026-12-21T13:00:02.328543-05:00",
+      "time_text": "1:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "How Bogotá Took Back Its Streets With Paint and Plants",
+          "url": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
+          "source": "Reasons to be Cheerful",
+          "label": "world",
+          "summary": "At one busy junction in Bogotá's San Felipe neighborhood, crossing the road used to feel like a leap of faith because of fast cars and few speed limits. The city's Barrios Vitales program has changed that with simple tools like paint, planters, and redesigned crossings that slow traffic and give space back to people on foot. Residents like Johanna Morales say the difference is clear, with calmer traffic and safer streets. It shows that low-cost changes can make everyday life safer and more pleasant for neighbors.",
+          "why_good": "A real program that has already made streets safer and more livable using cheap, simple changes.",
+          "evergreen": false,
+          "age_text": "9 hours ago"
+        }
+      ]
+    }
+  },
+  "updated_text": "1:00 pm"
+}
