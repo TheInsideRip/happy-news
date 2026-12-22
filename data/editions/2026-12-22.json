@@ -17,7 +17,24 @@
           "age_text": "29 hours ago"
         }
       ]
+    },
+    "afternoon": {
+      "published_at": "2026-12-22T18:00:02.463457-05:00",
+      "time_text": "6:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Ancient Forests Swallowed by the Ocean Have Become 'Peat Reefs' Teeming with Marine Life",
+          "url": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
+          "source": "Good News Network",
+          "label": "ocean",
+          "summary": "Thousands of years ago, forests grew along the coast of Mozambique. Today, scientists have found them again beneath the sea. The drowned forests have turned into 'peat reefs' that are full of marine life, with a variety of species similar to what you would find on a coral reef. The discovery also raises a hopeful question: how many more of these hidden underwater habitats are still waiting to be found?",
+          "why_good": "A newly found, thriving ocean habitat shows nature making new homes for wildlife in unexpected places, and it points to more hidden havens that could be protected.",
+          "evergreen": false,
+          "age_text": "3 hours ago"
+        }
+      ]
     }
   },
-  "updated_text": "1:00 pm"
+  "updated_text": "6:00 pm"
 }
