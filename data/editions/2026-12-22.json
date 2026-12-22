@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-22",
+  "slots": {
+    "morning": {
+      "published_at": "2026-12-22T13:00:02.275921-05:00",
+      "time_text": "1:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Non-Verbal Autistic Man Recycles 1 Million Cans and Bottles, Raising $32K for Charity",
+          "url": "https://www.goodnewsnetwork.org/non-verbal-autist-recycles-1-million-cans-and-bottles-raising-32k-for-charity/",
+          "source": "Good News Network",
+          "label": "people",
+          "summary": "Ryan Gilligan, an autistic man who lives in Australia's capital, has recycled more than 1 million glass bottles and metal cans. He does it through his own social enterprise, called RecycleAbilities. All that collecting has raised about $32,000 for charity. His story shows that anyone can make a real difference in their community, whatever their abilities.",
+          "why_good": "One person's steady effort has kept a million items out of the trash and put $32,000 into charity, and it shows that everyone has something to give.",
+          "evergreen": false,
+          "age_text": "29 hours ago"
+        }
+      ]
+    }
+  },
+  "updated_text": "1:00 pm"
+}
