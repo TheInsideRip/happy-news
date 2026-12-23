@@ -17,7 +17,24 @@
           "age_text": "5 hours ago"
         }
       ]
+    },
+    "afternoon": {
+      "published_at": "2026-12-23T18:00:02.337335-05:00",
+      "time_text": "6:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Man Spent 7 Years Picking up Plastic on Portugal's Coastline: 1.6 Tons and a Million Cigarettes",
+          "url": "https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/",
+          "source": "Good News Network",
+          "label": "earth",
+          "summary": "A German traveler known as the Trash Traveller, Andreas Noe, has finished a 7-year journey around Portugal's coastline and islands. Along the way he picked up an estimated 1.6 tons of plastic waste. He also collected about 1.1 million cigarette butts, which are tiny but harmful pieces of litter. All of that is now off the beaches and out of the sea. It shows how far one person's steady effort can go.",
+          "why_good": "One person finished a real, measurable cleanup that removed tons of plastic and over a million cigarette butts from Portugal's shores and the ocean.",
+          "evergreen": false,
+          "age_text": "3 hours ago"
+        }
+      ]
     }
   },
-  "updated_text": "1:00 pm"
+  "updated_text": "6:00 pm"
 }
