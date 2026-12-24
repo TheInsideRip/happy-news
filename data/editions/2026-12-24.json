@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-24",
+  "slots": {
+    "morning": {
+      "published_at": "2026-12-24T13:00:02.275409-05:00",
+      "time_text": "1:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
+          "url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
+          "source": "Good News Network",
+          "label": "animals",
+          "summary": "Eurasian river otters are back in the Han River, which runs right through the middle of Seoul, one of the biggest cities in the world. Scientists there have tracked their slow return over the past decade, starting with a single otter spotted in 2016. The animals had been missing from the river for about 30 years. Otters sit at the top of the river's food chain, so their comeback is a sign that the water and the wildlife living in it are healthier than they used to be.",
+          "why_good": "A top predator returning to a busy city river after three decades shows that the river's ecosystem is recovering.",
+          "evergreen": false,
+          "age_text": "1 hour ago"
+        }
+      ]
+    }
+  },
+  "updated_text": "1:00 pm"
+}
