@@ -17,7 +17,24 @@
           "age_text": "1 hour ago"
         }
       ]
+    },
+    "afternoon": {
+      "published_at": "2026-12-24T18:00:02.285116-05:00",
+      "time_text": "6:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Santa Still Reaches the Most Remote Places on Earth Thanks to the Longest-Running Humanitarian Mission",
+          "url": "https://www.goodnewsnetwork.org/operation-christmas-drop-record-300-bundles-remote-pacific-islands/",
+          "source": "Good News Network",
+          "label": "people",
+          "summary": "Every December, Operation Christmas Drop sends aircraft over remote Pacific islands to parachute down bundles of food, tools, supplies and toys. It is the longest-running humanitarian mission of its kind, and islanders who live far from shops and shipping routes count on it. This year's effort set a record, with about 300 bundles delivered. It is a good reminder that people are still going to great lengths to make sure even the most isolated communities get something to celebrate.",
+          "why_good": "A long-running aid mission actually delivered a record amount of supplies and holiday cheer to far-flung island communities.",
+          "evergreen": false,
+          "age_text": "30 hours ago"
+        }
+      ]
     }
   },
-  "updated_text": "1:00 pm"
+  "updated_text": "6:00 pm"
 }
