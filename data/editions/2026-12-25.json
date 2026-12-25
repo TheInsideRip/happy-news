@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-25",
+  "slots": {
+    "morning": {
+      "published_at": "2026-12-25T13:00:02.548273-05:00",
+      "time_text": "1:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
+          "url": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
+          "source": "Good News Network",
+          "label": "health",
+          "summary": "The World Health Organization has officially certified the Himalayan kingdom of Bhutan as malaria-free, making it the 48th country to reach this milestone. It took about sixty years of steady work to get there. Malaria might seem an unlikely problem for the country with the highest average elevation on Earth, but it was once a major public health threat in Bhutan's warmer, low-lying areas. Now the disease has been wiped out there, and families no longer have to live with the risk.",
+          "why_good": "A whole nation has been certified free of a disease that has sickened and killed people for centuries, and it happened through decades of sustained public health work.",
+          "evergreen": false,
+          "age_text": "1 hour ago"
+        }
+      ]
+    }
+  },
+  "updated_text": "1:00 pm"
+}
