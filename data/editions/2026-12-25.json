@@ -17,7 +17,24 @@
           "age_text": "1 hour ago"
         }
       ]
+    },
+    "afternoon": {
+      "published_at": "2026-12-25T18:00:02.250594-05:00",
+      "time_text": "6:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "17-Year-Old 'Sock Kid' Collects and Donates More than 20,000 Winter Items Over 10 Years",
+          "url": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/",
+          "source": "Good News Network",
+          "label": "people",
+          "summary": "When Aiden Silverton was 7, he noticed a hole in a stranger's sock and decided he wanted to help people stay warm. Ten winters later, the Fort Thomas, Kentucky, teen, known around town as \"The Sock Kid,\" is finishing his final clothing drive. Over the decade he has collected and given away more than 20,000 winter items for people in need. It's a lovely reminder that a small, kind idea from a child can keep growing for years.",
+          "why_good": "One child's simple act of kindness turned into ten years of real warmth for more than 20,000 donated winter items' worth of people in need.",
+          "evergreen": false,
+          "age_text": "8 hours ago"
+        }
+      ]
     }
   },
-  "updated_text": "1:00 pm"
+  "updated_text": "6:00 pm"
 }
