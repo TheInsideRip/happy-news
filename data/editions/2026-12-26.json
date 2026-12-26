@@ -17,7 +17,24 @@
           "age_text": "28 hours ago"
         }
       ]
+    },
+    "afternoon": {
+      "published_at": "2026-12-26T18:00:01.863531-05:00",
+      "time_text": "6:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free",
+          "url": "https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/",
+          "source": "Good News Network",
+          "label": "people",
+          "summary": "The University of Wisconsin has widened its financial aid program so that any student whose family earns $100,000 a year or less can attend the Madison campus without paying tuition. The program is called Bucky's Tuition Promise, after the university's badger mascot. It has already covered tuition and fees for 8,462 Wisconsin students. Now even more families can count on a college degree without the worry of tuition bills.",
+          "why_good": "A program that has already helped thousands of students is now open to many more families, making college more affordable.",
+          "evergreen": false,
+          "age_text": "2 hours ago"
+        }
+      ]
     }
   },
-  "updated_text": "1:00 pm"
+  "updated_text": "6:00 pm"
 }
