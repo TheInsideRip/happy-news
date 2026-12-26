@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-26",
+  "slots": {
+    "morning": {
+      "published_at": "2026-12-26T13:00:02.171148-05:00",
+      "time_text": "1:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "'Christmas Miracle' Arrives as Viral Video Helps 81-Year-Old Finally Retire",
+          "url": "https://www.goodnewsnetwork.org/christmas-miracle-81-year-old-retire/",
+          "source": "Good News Network",
+          "label": "people",
+          "summary": "For the first time, 81-year-old Paul McCarthy is spending Christmas as a retiree. He had been mowing lawns seven days a week to support himself and his wife, who hasn't been able to work since a heart attack in 2002. A Melbourne content creator shared his story in a video, and it spread widely enough to help him finally hang up the mower. After a lifetime of hard work, he gets to rest.",
+          "why_good": "A hardworking man who never got a break finally gets to retire because strangers cared enough to share his story.",
+          "evergreen": false,
+          "age_text": "28 hours ago"
+        }
+      ]
+    }
+  },
+  "updated_text": "1:00 pm"
+}
