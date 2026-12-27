@@ -17,7 +17,24 @@
           "age_text": "1 hour ago"
         }
       ]
+    },
+    "afternoon": {
+      "published_at": "2026-12-27T18:00:02.463088-05:00",
+      "time_text": "6:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "L.A. Collects 3.3Bil Gallons of Water During Recent Storms–Equal to 5,000 Olympic-sized Pools",
+          "url": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/",
+          "source": "Good News Network",
+          "label": "earth",
+          "summary": "After days of heavy rain in December, Los Angeles captured and stored 3.3 billion gallons of stormwater, enough to fill more than 5,000 Olympic-sized swimming pools. The water was collected between November 30 and December, rather than rushing out to sea. City officials say it will help replenish local water supplies. For a region that often struggles with dry spells, it's a big win from the city's storm-capture systems doing their job.",
+          "why_good": "Rain that could have been lost to the ocean was saved, strengthening Los Angeles's local water supply for the dry months ahead.",
+          "evergreen": false,
+          "age_text": "3 hours ago"
+        }
+      ]
     }
   },
-  "updated_text": "1:00 pm"
+  "updated_text": "6:00 pm"
 }
