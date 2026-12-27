@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-27",
+  "slots": {
+    "morning": {
+      "published_at": "2026-12-27T13:00:02.080238-05:00",
+      "time_text": "1:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Greeks Uncover Ancient Mosaic Floor in Hall Where Aristotle Taught, Made of Thousands of Pebbles",
+          "url": "https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/",
+          "source": "Good News Network",
+          "label": "science",
+          "summary": "Archaeologists in Northern Greece have uncovered a beautiful mosaic floor that is about 2,500 years old. It is made of thousands of tiny pebbles and covers about 150 square meters. It was found at Mieza, inside a royal school built for Alexander the Great, where the young prince was taught by Aristotle. After centuries under the soil, the floor can now be seen again, a rare look at the place where one of history's most famous students learned.",
+          "why_good": "A remarkable piece of shared human history has been recovered and can be studied and appreciated again.",
+          "evergreen": false,
+          "age_text": "1 hour ago"
+        }
+      ]
+    }
+  },
+  "updated_text": "1:00 pm"
+}
