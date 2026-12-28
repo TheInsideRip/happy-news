@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-28",
+  "slots": {
+    "morning": {
+      "published_at": "2026-12-28T13:00:02.458109-05:00",
+      "time_text": "1:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Volunteering in America Surges to Highest Rate on Record According to Two-Year Study",
+          "url": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
+          "source": "Good News Network",
+          "label": "people",
+          "summary": "More Americans gave their time to help others in 2025 than in any year on record. Researchers found that 83.8 million people volunteered through an organization, which works out to nearly 1 in 3 Americans. They pitched in at food banks, schools, and many other places that rely on helping hands. The finding comes from a two-year survey, and it shows neighbors showing up for each other in record numbers.",
+          "why_good": "A measured, record-breaking rise in people helping their communities shows generosity is growing, and it has already happened.",
+          "evergreen": false,
+          "age_text": "1 hour ago"
+        }
+      ]
+    }
+  },
+  "updated_text": "1:00 pm"
+}
