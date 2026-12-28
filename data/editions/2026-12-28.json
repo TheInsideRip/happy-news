@@ -17,7 +17,24 @@
           "age_text": "1 hour ago"
         }
       ]
+    },
+    "afternoon": {
+      "published_at": "2026-12-28T18:00:02.429550-05:00",
+      "time_text": "6:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "New Commercial CT Scanner Design Cuts Patient Radiation Exposure by 90%",
+          "url": "https://www.goodnewsnetwork.org/new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90/",
+          "source": "Good News Network",
+          "label": "health",
+          "summary": "Hospitals in China have started using a new kind of CT scanner in everyday patient care, and it can cut the radiation a patient receives by up to 90%. These photon-counting scanners were developed by Neusoft Medical Systems after about ten years of research. Hospitals in both the far north and the southeast of the country are already using them. For anyone who needs repeat scans, including children and people being monitored for long-term illness, that means clearer pictures with far less worry about radiation.",
+          "why_good": "A real, in-use medical advance that makes a common scan much safer for patients.",
+          "evergreen": false,
+          "age_text": "2 hours ago"
+        }
+      ]
     }
   },
-  "updated_text": "1:00 pm"
+  "updated_text": "6:00 pm"
 }
