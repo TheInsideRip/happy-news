@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-29",
+  "slots": {
+    "morning": {
+      "published_at": "2026-12-29T13:00:02.318038-05:00",
+      "time_text": "1:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "New, Low-Cost Incubators Have Saved Thousands of Newborns in 37 Countries",
+          "url": "https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/",
+          "source": "Good News Network",
+          "label": "health",
+          "summary": "A portable, low-cost baby incubator has now helped save thousands of babies born too early. It is in use in 37 countries, including India and Senegal. Hospitals in poorer countries often can't get a standard incubator, so the design was built to get around the three biggest obstacles they face. Babies who might once have been lost are now going home with their families.",
+          "why_good": "A real device already in hospitals is keeping thousands of premature babies alive in places where incubators were hard to get.",
+          "evergreen": false,
+          "age_text": "3 hours ago"
+        }
+      ]
+    }
+  },
+  "updated_text": "1:00 pm"
+}
