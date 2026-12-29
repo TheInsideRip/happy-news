@@ -17,7 +17,24 @@
           "age_text": "3 hours ago"
         }
       ]
+    },
+    "afternoon": {
+      "published_at": "2026-12-29T18:00:02.394293-05:00",
+      "time_text": "6:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "99-Year-Old WWII Navy Veteran Becomes UCF's Oldest Graduate",
+          "url": "https://www.goodnewsnetwork.org/99-year-old-wwii-veteran-ucf-oldest-graduate/",
+          "source": "Good News Network",
+          "label": "people",
+          "summary": "Ed Cerni, a 99-year-old Navy veteran of World War II, has just earned his degree from the University of Central Florida. That makes him the oldest graduate in the school's history. His path to a diploma was anything but ordinary, and the goal had been decades in the making. Ed's story is a lovely reminder, as a new year begins, that it's never too late to chase a dream.",
+          "why_good": "A real, completed achievement that celebrates perseverance and lifelong learning, with no conflict or tragedy at its core.",
+          "evergreen": false,
+          "age_text": "33 hours ago"
+        }
+      ]
     }
   },
-  "updated_text": "1:00 pm"
+  "updated_text": "6:00 pm"
 }
