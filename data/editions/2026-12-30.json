@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-30",
+  "slots": {
+    "morning": {
+      "published_at": "2026-12-30T13:00:02.408217-05:00",
+      "time_text": "1:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Deforestation in Two of Brazil's Critical Ecosystems Slows to Lowest Level on Record in 2026",
+          "url": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
+          "source": "Good News Network",
+          "label": "earth",
+          "summary": "Brazil has recorded its lowest deforestation levels ever measured in both the Amazon rainforest and the neighboring Cerrado savannah. The Amazon Basin lost just 1,288 square miles of forest between July 2025 and July 2026, a 42% drop from the previous 12-month period. These forests store huge amounts of carbon, shelter countless species, and help regulate rainfall. Seeing losses fall this sharply in two ecosystems at once shows that protection efforts are really working.",
+          "why_good": "Measured, record-low forest loss in the Amazon and Cerrado is a concrete result that benefits the climate, wildlife, and the people who depend on these landscapes.",
+          "evergreen": false,
+          "age_text": "3 hours ago"
+        }
+      ]
+    }
+  },
+  "updated_text": "1:00 pm"
+}
