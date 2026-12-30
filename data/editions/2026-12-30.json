@@ -17,7 +17,24 @@
           "age_text": "3 hours ago"
         }
       ]
+    },
+    "afternoon": {
+      "published_at": "2026-12-30T18:00:02.355199-05:00",
+      "time_text": "6:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
+          "url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
+          "source": "Good News Network",
+          "label": "animals",
+          "summary": "Conservationists have returned two Arabian caracals to a reserve in northwestern Saudi Arabia, a part of the country where the species hasn't been recorded since the 1990s. The medium-sized wild cat, known for its tufted ears and incredible leaping ability, is the first predator brought back under the country's ReWild Arabia program. The program aims to restore healthy, balanced ecosystems across the desert. Having a top hunter back on the landscape is a big step toward nature working the way it's meant to.",
+          "why_good": "A native wild cat missing for about 30 years has actually been returned to its home habitat, marking the first predator reintroduction in Saudi Arabia's rewilding effort.",
+          "evergreen": false,
+          "age_text": "6 hours ago"
+        }
+      ]
     }
   },
-  "updated_text": "1:00 pm"
+  "updated_text": "6:00 pm"
 }
