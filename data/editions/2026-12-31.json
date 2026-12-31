@@ -17,7 +17,24 @@
           "age_text": "1 hour ago"
         }
       ]
+    },
+    "afternoon": {
+      "published_at": "2026-12-31T18:00:02.218233-05:00",
+      "time_text": "6:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Trees Are Absorbing 25% More Carbon Now Than a Century Ago, 100-year Analysis Shows",
+          "url": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/",
+          "source": "Good News Network",
+          "label": "earth",
+          "summary": "Scientists studied more than 100 years of growth rings in 144 tree species, taken from about 500 forests around the world. They found that since 1901, trees have become much better at photosynthesis, the process they use to pull carbon dioxide out of the air through their leaves. The result is that trees are now absorbing about 25% more carbon than they did a century ago. The world's forests are quietly doing more to help balance the air than anyone had measured before.",
+          "why_good": "Measured evidence from real tree rings shows the world's forests are pulling noticeably more carbon out of the air than they did a century ago.",
+          "evergreen": false,
+          "age_text": "8 hours ago"
+        }
+      ]
     }
   },
-  "updated_text": "1:00 pm"
+  "updated_text": "6:00 pm"
 }
