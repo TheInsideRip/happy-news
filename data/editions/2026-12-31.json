@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-31",
+  "slots": {
+    "morning": {
+      "published_at": "2026-12-31T13:00:02.036290-05:00",
+      "time_text": "1:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Private Landowners in South Africa's 'Flower Kingdom' Volunteer Their Properties to Conservation",
+          "url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+          "source": "Good News Network",
+          "label": "earth",
+          "summary": "This year, private landowners in South Africa's Cape region voluntarily committed their properties to help form a new set of protected areas. The region is often called a 'Floral Kingdom' because about 70% of its roughly 9,500 plant species grow nowhere else on Earth. By opening their own land to conservation, these owners are helping safeguard rare wildflowers and the habitats that support them. It's a hopeful example of ordinary people stepping up to protect something irreplaceable.",
+          "why_good": "Landowners actually committed their land to protection, safeguarding thousands of plant species found nowhere else on Earth.",
+          "evergreen": false,
+          "age_text": "1 hour ago"
+        }
+      ]
+    }
+  },
+  "updated_text": "1:00 pm"
+}
