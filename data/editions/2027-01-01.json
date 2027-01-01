@@ -1,0 +1,23 @@
+{
+  "date": "2027-01-01",
+  "slots": {
+    "morning": {
+      "published_at": "2027-01-01T13:00:01.855785-05:00",
+      "time_text": "1:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "Teaching Himself, Passionate Teen Leads Effort to Repair Town's 136-year-old Church Organ",
+          "url": "https://www.goodnewsnetwork.org/teaching-himself-passionate-teen-leads-effort-to-repair-towns-136-year-old-church-organ/",
+          "source": "Good News Network",
+          "label": "people",
+          "summary": "A 16-year-old student named Dominic Botea has helped bring a 136-year-old church organ back to life in Bell Buckle, Tennessee. The organ at Bell Buckle United Methodist Church had been broken, and the congregation had gone years without hearing it during services. Dominic taught himself how the instrument works and led the effort to repair it. Now music is filling the church on Sundays again.",
+          "why_good": "A teenager's curiosity and hard work gave a small town its church music back after years of silence.",
+          "evergreen": false,
+          "age_text": "3 hours ago"
+        }
+      ]
+    }
+  },
+  "updated_text": "1:00 pm"
+}
