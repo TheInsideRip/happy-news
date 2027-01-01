@@ -17,7 +17,24 @@
           "age_text": "3 hours ago"
         }
       ]
+    },
+    "afternoon": {
+      "published_at": "2027-01-01T18:00:01.988611-05:00",
+      "time_text": "6:00 pm",
+      "note": null,
+      "stories": [
+        {
+          "title": "These Little Balls of Fur and Fury Are Breeding in England for the First Time in a Century",
+          "url": "https://www.goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century/",
+          "source": "Good News Network",
+          "label": "animals",
+          "summary": "European wildcats have had kittens in the English countryside for the first time in more than a century. Last year, 36 wildcats were released into woodlands in Somerset. Trail cameras in the Forest of Selwood have now spotted their young. The kittens are a sign that the cats have settled in and feel at home in their new woodland.",
+          "why_good": "A lost native species is raising a new generation in the wild in England, which shows the reintroduction is working.",
+          "evergreen": false,
+          "age_text": "3 hours ago"
+        }
+      ]
     }
   },
-  "updated_text": "1:00 pm"
+  "updated_text": "6:00 pm"
 }
